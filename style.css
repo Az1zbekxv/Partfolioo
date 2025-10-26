@@ -1,0 +1,430 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+.container{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+
+nav .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-family: cursive;
+    font-size: 20px;
+    color: white;
+    font-weight: 500;
+}
+
+.logo{
+    font-weight: 900;
+    font-size: 22px;
+    font-family: cursive;
+    color: rgb(0, 0, 0);
+}
+
+.nav_link{
+    color: gray;
+}
+
+.nav_link:hover {
+ color: rgb(10, 1, 178);
+}
+
+nav{  
+    z-index: 9;
+    width: 100%;
+   box-shadow: 1px 1px 1px;
+}
+
+span{
+    color: #2965f1;
+}
+
+header{
+    margin-top: 100px;
+}
+
+.left{
+    width: 500px;
+    height: 300px;
+    margin-left: 50px;
+    margin-right: 50px;
+
+    h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+    
+}
+
+p{
+    color: gray;
+}
+
+button {
+ appearance: none;
+ background-color: transparent;
+ border: 0.125em solid grey;
+ border-radius: 0.9375em;
+ box-sizing: border-box;
+ color: #3B3B3B;
+ cursor: pointer;
+ display: inline-block;
+ font-family: Roobert,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";
+ font-size: 13px;
+ font-weight: 600;
+ line-height: normal;
+ margin: 0;
+ min-height: 3.75em;
+ min-width: 0;
+ outline: none;
+ padding: 1em 2.3em;
+ text-align: center;
+ text-decoration: none;
+ transition: all 300ms cubic-bezier(.23, 1, 0.32, 1);
+ user-select: none;
+ -webkit-user-select: none;
+ touch-action: manipulation;
+ will-change: transform;
+ margin-top: 40px;
+ margin-right: 20px;
+ 
+}
+
+button:disabled {
+ pointer-events: none;
+}
+
+button:hover {
+ color: #fff;
+ background-color: #1A1A1A;
+ box-shadow: rgba(0, 0, 0, 0.25) 0 8px 15px;
+ transform: translateY(-2px);
+}
+
+button:active {
+ box-shadow: none;
+ transform: translateY(0);
+}
+
+}
+
+.wrap_container{
+    display: flex;
+}
+
+.right{
+
+    .right_img{
+        width: 500px;
+        height: 350px;
+        border-radius: 20px;
+    }
+}
+
+.about{
+    width: 1136px;
+    margin-top: 200px;
+    margin-bottom: 100px;
+
+    h2{
+        font-size: 35px;
+        font-family: sans-serif;
+        margin-bottom: 30px;
+    }
+
+    p{
+        color: #1E293B;
+        font-family: sans-serif;
+        font-size: 16px;
+        
+    }
+
+    
+
+}
+
+
+
+
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+}
+
+.tech-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+
+.tech-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    
+}
+
+.tech-item:hover {
+    transform: translateY(-10px);
+}
+
+.tech-icon {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    font-size: 50px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.tech-item:hover .tech-icon {
+    transform: scale(1.1);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.html-icon {
+    background: linear-gradient(135deg, #f06529 0%, #fbb034 100%);
+}
+
+.css-icon {
+    background: linear-gradient(135deg, #264de4 0%, #2965f1 100%);
+}
+
+.js-icon {
+    background: linear-gradient(135deg, #f7df1e 0%, #fcc419 100%);
+    color: #333;
+}
+
+.react-icon {
+    background: linear-gradient(135deg, #61dafb 0%, #00d4ff 100%);
+    color: #333;
+}
+
+.tailwind-icon {
+    background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+}
+
+.git-icon {
+    background: linear-gradient(135deg, #f34f29 0%, #ff6b35 100%);
+}
+
+.bootstrap-icon {
+    background: linear-gradient(135deg, #7952b3 0%, #9d6fd1 100%);
+}
+
+.python-icon {
+    background: linear-gradient(135deg, #3776ab 0%, #ffd43b 100%);
+    color: #333;
+}
+
+.tech-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: black;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+    .tech-row {
+        gap: 20px;
+        padding: 30px 10px;
+    }
+
+    .tech-icon {
+        width: 80px;
+        height: 80px;
+        font-size: 40px;
+    }
+
+    .tech-name {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .tech-row {
+        gap: 15px;
+        padding: 20px 10px;
+    }
+
+    .tech-icon {
+        width: 70px;
+        height: 70px;
+        font-size: 35px;
+    }
+
+    .tech-name {
+        font-size: 12px;
+    }
+}
+
+.html_img{
+    width: 100px;
+    
+}
+
+.css_img{
+    width: 80px;
+}
+
+.js_img{
+    width: 75px;
+    border-radius: 5px;
+}
+
+.react_img{
+    width: 80px;
+    border-radius: 5px;
+}
+
+.tailwind_img{
+    width: 80px;
+    border-radius: 5px;
+}
+
+.git_img{
+    width: 80px;
+    border-radius: 5px;
+}
+
+.bootstrap_img{
+    width: 80px;
+    border-radius: 5px;
+}
+
+.phyton_img{
+    width: 100px;
+}
+
+.skills{
+    margin-top: 150px;
+
+h2{
+    font-size: 35px;
+    font-family: sans-serif;
+}
+
+}
+
+
+.contact{
+    margin-top: 100px;
+
+    h2{
+        font-size: 35px;
+        font-family: sans-serif;
+    }
+
+   
+}
+
+ .i_wrap{
+        max-width: 1200px;
+        margin-top: 20px;
+        
+
+        .i1{
+            width: 100%;
+            padding: 15px; 
+            margin: 10px;
+            border-radius: 10px;
+            border-color:#818181 ; 
+            border-style: ridge;
+           
+            
+        }
+
+        .i2{
+            width:100%;
+            padding: 15px; 
+            margin: 10px;
+            border-radius: 10px;
+            border-color:grey ; 
+        }
+
+        .i3{
+            width: 100%;
+            padding: 10px 0 60px 10px ; 
+            margin: 10px;
+            border-radius: 10px;
+            border-color:grey ; 
+            
+        }
+
+        
+    }
+
+
+
+    
+button {
+ font-size: 17px;
+ padding: 0.5em 2em;
+ border: transparent;
+ box-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+ background: dodgerblue;
+ color: white;
+ border-radius: 4px;
+ width: 100%;
+ margin-bottom: 50px;
+ margin-top: 20px;
+ margin-left: 10px;
+}
+
+button:hover {
+ background: rgb(2,0,36);
+ background: linear-gradient(90deg, rgba(30,144,255,1) 0%, rgba(0,212,255,1) 100%);
+}
+
+button:active {
+ transform: translate(0em, 0.2em);
+}
+
+.wrap{
+    text-align: center;
+    margin: 50px;
+
+    p{
+        color: gray;
+    }
+
+  
+}
+
+  hr{
+        margin-top: 100px;
+    }
